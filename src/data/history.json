@@ -1,0 +1,23 @@
+{
+  "cards": [
+    {
+      "id": "2bfd9b16-f9de-48e9-9ab4-b47ce2e4f511",
+      "data": {
+        "firstName": "Mahamadi",
+        "lastName": "TASSEMBEDO",
+        "phone": "+226 54458712",
+        "email": "tassembedom5@gmail.com",
+        "profession": "",
+        "company": "El Immeka International",
+        "address": "Secteur 51, Ouagadougou Burkina Faso",
+        "website": "portofoliodima.vercel.app",
+        "whatsapp": "+22654458712",
+        "linkedin": "linkedin.com/mahamadi-tassembedo",
+        "facebook": "facebook.com/mohamedjr-tassembedo"
+      },
+      "vcard": "BEGIN:VCARD\r\nVERSION:3.0\r\nN:TASSEMBEDO;Mahamadi;;;\r\nFN:Mahamadi TASSEMBEDO\r\nTEL;TYPE=CELL:+226 54458712\r\nEMAIL;TYPE=WORK:tassembedom5@gmail.com\r\nORG:El Immeka International\r\nADR;TYPE=WORK:;;Secteur 51, Ouagadougou Burkina Faso;;;;\r\nURL;TYPE=WORK:portofoliodima.vercel.app\r\nX-SOCIALPROFILE;TYPE=whatsapp:+22654458712\r\nX-SOCIALPROFILE;TYPE=linkedin:linkedin.com/mahamadi-tassembedo\r\nX-SOCIALPROFILE;TYPE=facebook:facebook.com/mohamedjr-tassembedo\r\nEND:VCARD",
+      "createdAt": "2026-04-24T11:06:13.149Z",
+      "filename": "Mahamadi_TASSEMBEDO_2bfd9b16"
+    }
+  ]
+}

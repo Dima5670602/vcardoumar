@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node --check src/index.js)",
+      "Bash(node --check src/services/vcardService.js)",
+      "Bash(node --check src/services/qrcodeService.js)",
+      "Bash(node --check src/services/historyService.js)",
+      "Bash(node --check src/routes/vcard.js)",
+      "Bash(node --check \"F:\\\\Omar Congo\\\\vcard\\\\src\\\\index.js\")",
+      "Bash(node --check \"F:\\\\Omar Congo\\\\vcard\\\\src\\\\routes\\\\qrcode.js\")",
+      "Bash(node --check \"F:\\\\Omar Congo\\\\vcard\\\\src\\\\services\\\\qrcodeService.js\")",
+      "Bash(node --check \"F:\\\\Omar Congo\\\\vcard\\\\src\\\\services\\\\vcardService.js\")"
+    ]
+  }
+}

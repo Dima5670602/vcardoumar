@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QR Code – Carte de visite</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #0f172a;
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 28px;
+      padding: 32px 20px;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .qr-frame {
+      background: #ffffff;
+      border-radius: 20px;
+      padding: 20px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+    }
+    .qr-frame img {
+      display: block;
+      /* s'adapte à l'écran : 260px max, mais jamais plus de 75% de la largeur */
+      width:  min(260px, 75vw);
+      height: min(260px, 75vw);
+      object-fit: contain;
+    }
+
+    .hint {
+      color: #64748b;
+      font-size: 13px;
+      text-align: center;
+      letter-spacing: 0.03em;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      width: 100%;
+      max-width: 360px;
+    }
+    .btn {
+      flex: 1 1 120px;
+      padding: 14px 16px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      border: none;
+      display: flex; align-items: center; justify-content: center; gap: 7px;
+      text-decoration: none;
+      transition: opacity .15s, transform .1s;
+      letter-spacing: 0.02em;
+      /* zone de tap confortable sur mobile */
+      min-height: 50px;
+    }
+    @media (hover: hover) {
+      .btn:hover { opacity: .85; transform: translateY(-2px); }
+    }
+    .btn:active { opacity: .7; transform: scale(0.97); }
+
+    .btn-pdf { background: linear-gradient(135deg,#dc2626,#b91c1c); color:#fff; }
+    .btn-png { background:#052e16; color:#4ade80; border:1px solid #166534; }
+    .btn-vcf { background:#2d1657; color:#d8b4fe; border:1px solid #581c87; }
+
+    /* =========================================================
+       IMPRESSION — carte de visite 85.6 × 54 mm
+    ========================================================= */
+    @media print {
+      @page { size: 85.6mm 54mm; margin: 0; }
+      body { background: white; display: block; padding: 0; }
+      .qr-frame, .hint, .actions { display: none !important; }
+      .print-card { display: flex !important; }
+    }
+
+    .print-card {
+      display: none;
+      width: 85.6mm;
+      height: 54mm;
+      background: #ffffff;
+      align-items: center;
+      justify-content: center;
+    }
+    .print-card img {
+      width: 46mm;
+      height: 46mm;
+      object-fit: contain;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="qr-frame">
+    <img src="/exports/Congo_CheickOumar.png" alt="QR Code" />
+  </div>
+
+  <p class="hint">Scannez pour enregistrer le contact</p>
+
+  <div class="actions">
+    <button class="btn btn-pdf" onclick="window.print()">🗎 PDF</button>
+    <a class="btn btn-png" href="/exports/Congo_CheickOumar.png" download="Congo_CheickOumar.png">⬇ PNG</a>
+    <a class="btn btn-vcf" href="/exports/Congo_CheickOumar.vcf" download="Congo_CheickOumar.vcf">📇 vCard</a>
+  </div>
+
+  <!-- Carte imprimable : uniquement le QR, centralisé sur 85×54mm -->
+  <div class="print-card">
+    <img src="/exports/Congo_CheickOumar.png" alt="QR Code" />
+  </div>
+
+</body>
+</html>

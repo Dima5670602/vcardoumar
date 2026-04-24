@@ -1,0 +1,19 @@
+{
+  "name": "vcard-qrcode-generator",
+  "version": "1.0.0",
+  "description": "Premium vCard QR Code Generator - Digital Business Card Solution",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node src/index.js"
+  },
+  "keywords": ["vcard", "qrcode", "business-card", "contact", "digital-card"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "qrcode": "^1.5.3",
+    "uuid": "^9.0.0",
+    "cors": "^2.8.5"
+  }
+}
